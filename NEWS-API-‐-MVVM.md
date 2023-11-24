@@ -13,8 +13,10 @@ No need to install pods, Used SPM for the RNCryptor and SDWebImage. Open the pro
 ### Steps. 
 1. Clone the project 
 
-git@github.com:asankag/CaploitteNews.git
+ SSH->
+`git@github.com:asankag/CaploitteNews.git`
 
+ HHTP->
 https://github.com/asankag/CaploitteNews.git
 
 2. Open the project using CaploitteNews.xcodeproj file (IDE Xcode)
