@@ -7,6 +7,17 @@ UI / UX -> https://www.figma.com/file/UYmrerLyAp8i4Q6qvppBxy/News-App-UI-Kit-(Co
 ## Development platform and details
 Used swift 5.0 for development and used MVVM design patten. 
 
+## Installation guild lines
+No need to install pods, Used SPM for the RNCryptor and SDWebImage. Open the project file and wait till download SPM packages.
+
+### Steps. 
+1. Clone the project 
+git@github.com:asankag/CaploitteNews.git
+https://github.com/asankag/CaploitteNews.git
+2. Open the project using CaploitteNews.xcodeproj file (IDE Xcode)
+3. Wait for package download.
+4. Run the application.
+
 ## Features included
 
 1. Sign up for the application, sign-up data will be saved inside of the application. I used user default. The user name redundant
@@ -32,6 +43,7 @@ News API allows developers to retrieve news articles from specific regions, maki
 News API empowers developers to showcase the most relevant news by enabling powerful filtering options. By implementing filters based on category, language, and even specific news sources, developers can ensure that their users receive news content tailored to their interests. 
 9. Search screen, the user can set sort by option.
 10. Anywhere the user selects news, it will go to the detail view. 
+11. For the user defaults password I used encryption method using RNCryptor to secure the password.
 
 
 # Video tutorial - Sorry for the poor video quality GitHub not supporting more than 10 MB files
