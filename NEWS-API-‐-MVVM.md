@@ -7,7 +7,7 @@ UI / UX -> https://www.figma.com/file/UYmrerLyAp8i4Q6qvppBxy/News-App-UI-Kit-(Co
 ## Development platform and details
 Used swift 5.0 for development and used MVVM design patten. 
 
-## Installation guild lines
+## Installation guidelines
 No need to install pods, Used SPM for the RNCryptor and SDWebImage. Open the project file and wait till download SPM packages.
 
 ### Steps. 
